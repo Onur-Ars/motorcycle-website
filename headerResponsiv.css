@@ -1,0 +1,45 @@
+/* Masaüstünde Hamburger Butonunu Gizle */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #ff6600;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* MOBİL AYARLAR (Max-width: 768px) */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+        /* Buton mobilde görünsün */
+    }
+
+    header {
+        position: relative;
+        /* Menünün tam altında açılması için gerekli */
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #222;
+        padding: 20px 0;
+        border-bottom: 2px solid #ff6600;
+        z-index: 999;
+    }
+
+    nav.active {
+        display: block;
+    }
+
+    nav ul {
+        flex-direction: column;
+        /* Linkleri alt alta diz */
+        align-items: center;
+        gap: 20px;
+    }
+}
